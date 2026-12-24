@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMEGA Mathematics</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#071426;
+ color:#fff;
+}
+header{
+ padding:22px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #b99a55;
+}
+.logo{color:#d9bd78;font-size:23px;font-weight:bold}
+nav a{color:#fff;text-decoration:none;margin:0 10px}
+.hero{
+ min-height:75vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:35px 20px;
+ background:radial-gradient(ellipse at center,#183451,#071426 70%);
+}
+.omega{font-size:75px;color:#d9bd78}
+h1{font-size:38px;margin:12px}
+h1 span{color:#d9bd78}
+p{color:#d3d8df;line-height:1.9;font-size:18px}
+.btn{
+ display:inline-block;
+ background:#c6a65e;
+ color:#071426;
+ padding:14px 32px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:20px;
+}
+section{padding:45px 8%;text-align:center}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;margin-top:25px
+}
+.card{
+ background:#10243a;
+ border:1px solid #9d8148;
+ border-radius:12px;
+ padding:25px;
+}
+.card h3{color:#d9bd78}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#aaa;
+ border-top:1px solid #9d8148;
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">Ω OMEGA</div>
+ <nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#courses">الدورات</a>
+ </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <div class="omega">Ω</div>
+ <h1>OMEGA <span>Mathematics</span></h1>
+ <p>بوابتك نحو فهم الرياضيات وإتقانها</p>
+ <p>تعلم، تدرب، وتفوّق مع الأستاذ إسلام أبو زهرة</p>
+ <a class="btn" href="#courses">اكتشف الدورات</a>
+</div>
+
+<section id="courses">
+ <h2 style="color:#d9bd78">دوراتنا التعليمية</h2>
+ <div class="cards">
+  <div class="card">
+   <h3>الصف العاشر</h3>
+   <p>شرح المنهاج كاملاً بطريقة مبسطة ومنظمة.</p>
+  </div>
+  <div class="card">
+   <h3>التوجيهي</h3>
+   <p>تأسيس ومراجعة وتدريب على الأسئلة.</p>
+  </div>
+  <div class="card">
+   <h3>Calculus</h3>
+   <p>شرح التفاضل والتكامل خطوة بخطوة.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ OMEGA Mathematics © 2026
+ <p>الأستاذ إسلام أبو زهرة</p>
+</footer>
+</body>
+</html>
